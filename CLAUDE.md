@@ -11,7 +11,7 @@ A static page that describes kmezLabs and links to the GitHub Pages sites of the
 Their repos are checked out next to this one, in `../`:
 
 - **kmezBooks** (`../kmezBooks`): double-entry bookkeeping for small US businesses, as a standalone Chrome PWA. Each company's books are an encrypted folder on the user's own disk. Site: https://kmezlabs.github.io/kmezBooks/
-- **kmezCAM** (`../kmezCAM`): free, open-source CAM for CNC routers that runs in the browser. It does 2D design, toolpaths, 3D simulation and G-code export, with no install and no account. Site: https://kmezlabs.github.io/kmezCAM/ (the user guide is at `/guide/` and the reference manual at `/reference/`)
+- **kmezCAM** (`../kmezCAM`): free, open-source CAM for CNC routers that runs in the browser. It does 2D design, toolpaths, 3D simulation and G-code export, with no install and no account. It will live at https://kmezlabs.github.io/kmezCAM/ (the user guide at `/guide/` and the reference manual at `/reference/`). That site isn't live yet: the repo is private and is deployed only when a release is published. Until then the page shows "Coming soon" instead of a link. Once the site loads, swap the badge back for a link.
 
 To describe these projects on the page, take the wording and status from each sibling's README.md, and keep the page in step when those READMEs change.
 
